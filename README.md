@@ -4,6 +4,8 @@
 
 An end-to-end financial analytics portfolio project by **Ramam Gupta**, combining Excel, Power BI and MySQL to evaluate revenue growth, profitability, operating costs, working capital, cash generation and capital efficiency.
 
+**Explore the project:** [Dashboard previews](#dashboard-preview) · [Power BI dashboard](Maruti%20Suzuki%20-%20Financial%20Performance%20Dashboard.pbix) · [Financial analysis report (PDF)](Financial%20Analysis%20Report.pdf)
+
 ## Business objective
 
 Assess how Maruti Suzuki's financial performance evolved over five fiscal years and identify the drivers of growth, margin compression, liquidity and returns on capital. The analysis is designed as a management reporting and financial planning & analysis (FP&A) case study.
@@ -154,12 +156,12 @@ SQL techniques include joins, common table expressions, conditional aggregation,
 - **Excel:** [MSIL_FPA_Working_Model.xlsx](MSIL_FPA_Working_Model.xlsx)
 - **Cleaned data:** [maruti_financials.csv](maruti_financials.csv)
 - **SQL:** Nine numbered scripts listed above.
-- **Database backup:** SQL dump of the project schema, tables and views. The export completed, but restoration has not yet been tested.
-- **Power BI:** Download the included `.pbix` file and open it in Power BI Desktop. If refresh reports a missing source, update the Excel source path in Power Query to the downloaded workbook.
+- **Database backup:** A local SQL dump was exported successfully and is retained outside this repository; restoration has not yet been tested.
+- **Power BI:** Download [Maruti Suzuki - Financial Performance Dashboard.pbix](Maruti%20Suzuki%20-%20Financial%20Performance%20Dashboard.pbix) and open it in Power BI Desktop. If refresh reports a missing source, update the Excel source path in Power Query to the downloaded workbook.
 - **Dashboard previews:** [Dashboard Screenshots](Dashboard%20Screenshots/)
-- **Financial Analysis Report:** Companion report to be included with the completed portfolio.
+- **Financial analysis report:** [Financial Analysis Report.pdf](Financial%20Analysis%20Report.pdf) — a six-page report of findings, management priorities and methodological limitations.
 
-To recreate the SQL analysis using the scripts, create the database and staging table, import the cleaned CSV into the staging table, and run scripts 02–08 in order. Alternatively, restore the database dump into a suitable MySQL environment after reviewing the file. Use a separate test instance or schema to avoid overwriting existing work. Do not execute both setup routes against an already populated database without checking table state.
+To recreate the SQL analysis using the scripts, create the database and staging table, import the cleaned CSV into the staging table, and run scripts 02–08 in order. Use a separate test instance or schema to avoid overwriting existing work. Do not rerun setup scripts against an already populated database without checking table state.
 
 ## Author
 
